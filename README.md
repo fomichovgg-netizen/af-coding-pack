@@ -6,7 +6,7 @@ Engineering specifications, API contracts, example application, testing and rele
 
 ## Download / Скачать
 
-[**Complete pack ZIP**](af-coding-pack.zip) · 24 source files · [SHA-256](SHA256SUMS)
+[**Complete pack ZIP**](af-coding-pack.zip) · 26 source files · [SHA-256](SHA256SUMS)
 
 Give the repository URL to ChatGPT, Codex or Claude, and ask it to open
 [AI-START.md](AI-START.md). The archive contains the full folder structure,
